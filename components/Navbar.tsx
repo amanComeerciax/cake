@@ -20,10 +20,10 @@ const Navbar = () => {
     <>
       <nav className="w-full bg-white sticky top-0 z-40 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex justify-between items-center h-16 md:h-20">
+          <div className="flex justify-between items-center h-16 sm:h-20 md:h-24">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-2 shrink-0">
-              <div className="relative w-24 h-8 sm:w-36 sm:h-10 md:w-48 md:h-14">
+            <Link href="/" className="flex items-center gap-2 shrink-0 w-40 sm:w-56 md:w-64">
+              <div className="relative w-full h-14 sm:h-16 md:h-20">
                 <Image src="/images/File-Photoroom.png" alt="Logo" fill className="object-contain object-left" priority />
               </div>
             </Link>
@@ -54,7 +54,7 @@ const Navbar = () => {
             </div>
 
             {/* Right Side Icons & CTA */}
-            <div className="flex items-center gap-3 sm:gap-4 shrink-0">
+            <div className="flex items-center justify-end gap-3 sm:gap-4 shrink-0 w-40 sm:w-56 md:w-64">
               <button className="text-dark hover:text-primary transition-colors">
                 <User size={20} />
               </button>
@@ -100,7 +100,7 @@ const Navbar = () => {
             >
               <div className="flex justify-between items-center mb-8">
                 <div className="flex items-center gap-2">
-                  <div className="relative w-36 h-10">
+                  <div className="relative w-40 h-12">
                     <Image src="/images/File-Photoroom.png" alt="Logo" fill className="object-contain object-left" />
                   </div>
                 </div>
