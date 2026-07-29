@@ -110,7 +110,7 @@ const Testimonial = () => {
               <h3 className="font-heading font-extrabold text-xl text-dark mb-3">Variety of Flavors</h3>
               
               <p className="text-text-muted text-sm leading-relaxed mb-6">
-                "I absolutely love their baked goods. The variety of flavors is amazing and everything tastes so fresh. Highly recommend them for any occasion!"
+                &quot;I absolutely love their baked goods. The variety of flavors is amazing and everything tastes so fresh. Highly recommend them for any occasion!&quot;
               </p>
               
               <div>
