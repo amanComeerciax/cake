@@ -60,9 +60,9 @@ const DeliverAnywhere = () => {
               className="absolute top-10 right-0 md:right-10 w-44 md:w-52 bg-white p-3 pb-8 rounded-lg shadow-xl z-10"
             >
               <div className="w-full aspect-square relative mb-2 bg-pink-50">
-                <Image src="/images/deliver-donut.png" alt="Donut" fill className="object-cover rounded" />
+                <Image src="/images/hero-cupcake.png" alt="Cupcake" fill className="object-cover rounded" />
               </div>
-              <p className="text-center font-bold text-dark text-sm">Donut Box</p>
+              <p className="text-center font-bold text-dark text-sm">Cupcake Box</p>
               <p className="text-center text-primary font-bold text-xs">$20.00</p>
             </motion.div>
 
@@ -88,9 +88,9 @@ const DeliverAnywhere = () => {
               className="absolute bottom-0 right-10 md:right-20 w-48 md:w-56 bg-white p-3 pb-8 rounded-lg shadow-xl z-20"
             >
               <div className="w-full aspect-square relative mb-2 bg-pink-50">
-                <Image src="/images/deliver-pastries.png" alt="Pastries" fill className="object-cover rounded" />
+                <Image src="/images/delicious-cake-with-fruits-Photoroom.png" alt="Fruit Cake" fill className="object-cover rounded" />
               </div>
-              <p className="text-center font-bold text-dark text-sm">Mixed Pastries</p>
+              <p className="text-center font-bold text-dark text-sm">Fruit Cake</p>
               <p className="text-center text-primary font-bold text-xs">$35.00</p>
             </motion.div>
             

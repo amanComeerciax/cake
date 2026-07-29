@@ -101,10 +101,10 @@ const Hero = () => {
             className="lg:col-span-5 relative h-[500px] md:h-[650px] w-full flex justify-center items-center mt-12 lg:mt-0"
           >
             {/* The Cream Blob */}
-            <div className="absolute w-[280px] h-[360px] sm:w-[320px] sm:h-[400px] md:w-[380px] md:h-[480px] bg-[#FEF6CC] rounded-[48px] z-0 flex flex-col justify-end items-center pb-8 overflow-hidden shadow-2xl shadow-pink-900/20">
-               {/* Faint LOVE CAKE text inside blob */}
-               <span className="font-heading font-medium text-4xl md:text-5xl text-[#E3DAA9]/50 tracking-wide text-center leading-tight">
-                 THE CHEESECAKE<br/>CORNER
+            <div className="absolute w-[260px] h-[340px] sm:w-[320px] sm:h-[400px] md:w-[380px] md:h-[480px] bg-[#FEF6CC] rounded-[48px] z-0 flex flex-col justify-center items-center overflow-hidden shadow-2xl shadow-pink-900/20 pt-16">
+               {/* Faint text inside blob */}
+               <span className="font-heading font-bold text-3xl sm:text-4xl md:text-5xl text-[#E3DAA9]/60 tracking-wider text-center leading-[1.1] uppercase">
+                 THE<br/>CHEESECAKE<br/>CORNER
                </span>
             </div>
 
@@ -130,7 +130,7 @@ const Hero = () => {
             <motion.div 
               animate={{ y: [0, -8, 0] }}
               transition={{ repeat: Infinity, duration: 3.5, ease: "easeInOut" }}
-              className="absolute -top-4 -left-2 sm:top-10 sm:left-4 md:top-14 md:-left-2 bg-white/40 backdrop-blur-md rounded-[20px] pr-8 pl-2 py-2 flex items-center gap-3 z-20 shadow-lg border border-white/40"
+              className="absolute top-10 left-0 sm:top-12 sm:left-4 md:top-14 lg:-left-2 bg-white/40 backdrop-blur-md rounded-[20px] pr-8 pl-2 py-2 flex items-center gap-3 z-30 shadow-lg border border-white/40 w-max"
             >
               <div className="w-10 h-10 rounded-full bg-white overflow-hidden relative shadow-sm">
                  <Image src="/images/chatgpt-hero-cake.png" alt="Cake" fill className="object-cover p-1" />
@@ -148,7 +148,7 @@ const Hero = () => {
             <motion.div 
               animate={{ y: [0, 8, 0] }}
               transition={{ repeat: Infinity, duration: 4, ease: "easeInOut", delay: 1 }}
-              className="absolute bottom-20 -right-2 sm:bottom-32 sm:right-0 md:bottom-40 md:-right-6 bg-white/40 backdrop-blur-md rounded-[20px] pr-8 pl-2 py-2 flex items-center gap-3 z-20 shadow-lg border border-white/40"
+              className="absolute bottom-[90px] right-0 sm:bottom-32 sm:right-4 md:bottom-40 lg:-right-6 bg-white/40 backdrop-blur-md rounded-[20px] pr-8 pl-2 py-2 flex items-center gap-3 z-30 shadow-lg border border-white/40"
             >
               <div className="w-10 h-10 rounded-full bg-white overflow-hidden relative shadow-sm">
                  <Image src="/images/chatgpt-hero-cake.png" alt="Cake" fill className="object-cover p-1" />
@@ -166,7 +166,7 @@ const Hero = () => {
             <motion.div 
               animate={{ y: [0, -5, 0] }}
               transition={{ repeat: Infinity, duration: 3, ease: "easeInOut", delay: 0.5 }}
-              className="absolute bottom-2 -left-2 sm:bottom-16 sm:-left-4 md:bottom-24 md:-left-16 bg-gradient-to-r from-white to-pink-50 rounded-full pl-2 pr-2 py-2 flex items-center gap-3 z-20 shadow-xl w-[210px] justify-between"
+              className="absolute bottom-2 left-0 right-0 mx-auto sm:right-auto sm:bottom-16 sm:left-4 md:bottom-24 lg:-left-16 bg-gradient-to-r from-white to-pink-50 rounded-full pl-2 pr-2 py-2 flex items-center gap-3 z-30 shadow-xl w-[210px] justify-between"
             >
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-pink-100 flex items-center justify-center text-2xl relative shadow-inner">
